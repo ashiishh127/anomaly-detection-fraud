@@ -1,0 +1,1 @@
+Anomaly detection system for credit card fraud using statistical and ML techniques — IQR, Z-Score, Isolation Forest, and Local Outlier Factor — built on a synthetic transaction dataset with 95:5 class imbalance. Evaluated using precision, recall, and F1-score.
